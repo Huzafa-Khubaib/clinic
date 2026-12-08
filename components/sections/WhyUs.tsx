@@ -37,7 +37,7 @@ export function WhyUs({ locale, dictionary }: WhyUsProps) {
     <section
       id="why-crystal"
       aria-labelledby="why-heading"
-      className="relative overflow-hidden bg-ink py-24 text-white sm:py-28 lg:py-32"
+      className="relative scroll-mt-24 overflow-hidden bg-ink py-24 text-white sm:py-28 lg:scroll-mt-28 lg:py-32"
     >
       <div
         className="pointer-events-none absolute inset-0 opacity-50"

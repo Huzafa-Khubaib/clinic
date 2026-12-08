@@ -32,7 +32,7 @@ export function ContactSection({ locale, dictionary }: ContactSectionProps) {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="relative overflow-hidden bg-crystal-50/70 py-24 sm:py-28 lg:py-32"
+      className="relative scroll-mt-24 overflow-hidden bg-crystal-50/70 py-24 sm:py-28 lg:scroll-mt-28 lg:py-32"
     >
       <div
         className="pointer-events-none absolute -start-32 top-20 size-[28rem] rounded-full bg-crystal-200/30 blur-[110px]"

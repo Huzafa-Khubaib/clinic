@@ -278,7 +278,7 @@ export function Hero({ locale, dictionary }: HeroProps) {
                 ease: "easeInOut",
                 delay: 0.6,
               }}
-              className="glass-panel absolute -bottom-6 end-0 w-[15.5rem] rounded-[1.4rem] p-4 sm:-end-7"
+              className="glass-panel absolute -bottom-6 end-0 w-[15.5rem] rounded-[1.4rem] bg-white/95 p-4 sm:-end-7"
             >
               <div className="flex items-center justify-between">
                 <span className="text-[0.56rem] font-bold uppercase tracking-[0.18em] text-crystal-700/65">

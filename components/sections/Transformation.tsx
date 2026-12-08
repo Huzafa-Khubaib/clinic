@@ -19,7 +19,7 @@ export function Transformation({ locale, dictionary }: TransformationProps) {
     <section
       id="results"
       aria-labelledby="results-heading"
-      className="relative overflow-hidden bg-crystal-50/75 py-24 sm:py-28 lg:py-32"
+      className="relative scroll-mt-24 overflow-hidden bg-crystal-50/75 py-24 sm:py-28 lg:scroll-mt-28 lg:py-32"
     >
       <div
         className="pointer-events-none absolute -end-32 top-20 size-[30rem] rounded-full bg-gold-200/20 blur-[100px]"

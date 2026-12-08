@@ -143,12 +143,12 @@ export default async function LocaleLayout({
         "@type": ["Dentist", "LocalBusiness", "MedicalClinic"],
         "@id": `${site.siteUrl}/#clinic`,
         name: dictionary.brand.name,
-        alternateName: "Crystal Dental & Derma Clinics",
+        alternateName:
+          locale === "ar" ? site.name.en : site.name.ar,
         description: dictionary.meta.description,
         url: `${site.siteUrl}/${locale}`,
         image: `${site.siteUrl}/images/og-image.jpg`,
         telephone: site.phone,
-        priceRange: "$$",
         medicalSpecialty: ["Dentistry", "Dermatology"],
         currenciesAccepted: "SAR",
         paymentAccepted:
@@ -218,7 +218,7 @@ export default async function LocaleLayout({
               "@type": "MedicalProcedure",
               name: service.title.en,
               alternateName: service.title.ar,
-              url: `${site.siteUrl}/en/services/${service.slug}`,
+              url: `${site.siteUrl}/${locale}/services/${service.slug}`,
             },
           })),
         },

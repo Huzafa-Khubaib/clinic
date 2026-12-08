@@ -23,7 +23,7 @@ export function FaqSection({ dictionary }: FaqSectionProps) {
     <section
       id="faq"
       aria-labelledby="faq-heading"
-      className="relative overflow-hidden bg-white py-24 sm:py-28 lg:py-32"
+      className="relative scroll-mt-24 overflow-hidden bg-white py-24 sm:py-28 lg:scroll-mt-28 lg:py-32"
     >
       <div
         className="pointer-events-none absolute -end-32 top-40 size-80 rounded-full bg-crystal-100/60 blur-[100px]"

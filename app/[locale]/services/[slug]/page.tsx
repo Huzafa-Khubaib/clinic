@@ -435,7 +435,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
                       <p className="mt-2 text-[0.74rem] leading-6 text-ink/45">
                         {item.short[locale]}
                       </p>
-                      <span className="mt-auto flex items-center justify-between border-t border-ink/[0.05] pt-4 mt-5 text-[0.65rem] font-semibold text-crystal-700">
+                      <span className="mt-auto flex items-center justify-between border-t border-ink/[0.05] pt-4 text-[0.65rem] font-semibold text-crystal-700">
                         {common.learnMore}
                         <span className="grid size-7 place-items-center rounded-full bg-white text-ink/45 ring-1 ring-ink/[0.06] transition-colors group-hover:bg-ink group-hover:text-white">
                           <ArrowUpRight className="size-3 rtl-flip" />

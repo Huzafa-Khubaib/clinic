@@ -69,7 +69,7 @@ export function ReviewsSection({ locale, dictionary }: ReviewsSectionProps) {
     <section
       id="reviews"
       aria-labelledby="reviews-heading"
-      className="relative overflow-hidden bg-crystal-50/80 py-24 sm:py-28 lg:py-32"
+      className="relative scroll-mt-24 overflow-hidden bg-crystal-50/80 py-24 sm:py-28 lg:scroll-mt-28 lg:py-32"
     >
       <div
         className="pointer-events-none absolute -start-24 top-1/3 size-80 rounded-full bg-crystal-200/35 blur-[100px]"

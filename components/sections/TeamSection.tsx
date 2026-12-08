@@ -22,7 +22,7 @@ export function TeamSection({ locale, dictionary }: TeamSectionProps) {
     <section
       id="team"
       aria-labelledby="team-heading"
-      className="relative overflow-hidden bg-white py-24 sm:py-28 lg:py-32"
+      className="relative scroll-mt-24 overflow-hidden bg-white py-24 sm:py-28 lg:scroll-mt-28 lg:py-32"
     >
       <div
         className="pointer-events-none absolute -start-20 top-40 size-72 rounded-full bg-crystal-100/70 blur-[90px]"

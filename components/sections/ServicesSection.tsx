@@ -21,7 +21,7 @@ export function ServicesSection({ locale, dictionary }: ServicesSectionProps) {
     <section
       id="services"
       aria-labelledby="services-heading"
-      className="relative overflow-hidden bg-white py-24 sm:py-28 lg:py-32"
+      className="relative scroll-mt-24 overflow-hidden bg-white py-24 sm:py-28 lg:scroll-mt-28 lg:py-32"
     >
       <div
         className="pointer-events-none absolute -start-32 top-30 size-[26rem] rounded-full bg-crystal-100/55 blur-[100px]"

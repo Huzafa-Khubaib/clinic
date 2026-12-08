@@ -26,7 +26,7 @@ export function BookingSection({ locale, dictionary }: BookingSectionProps) {
     <section
       id="book"
       aria-labelledby="booking-heading"
-      className="relative overflow-hidden bg-[linear-gradient(140deg,#fbfefd_0%,#eef8f6_48%,#f8fbfa_100%)] py-24 sm:py-28 lg:py-32"
+      className="relative scroll-mt-24 overflow-hidden bg-[linear-gradient(140deg,#fbfefd_0%,#eef8f6_48%,#f8fbfa_100%)] py-24 sm:py-28 lg:scroll-mt-28 lg:py-32"
     >
       <div
         className="pointer-events-none absolute inset-0 fine-grid opacity-50 [mask-image:radial-gradient(ellipse_at_58%_48%,black,transparent_66%)]"

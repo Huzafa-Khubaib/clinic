@@ -14,7 +14,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useForm, type Resolver } from "react-hook-form";
+import { useForm, useWatch, type Resolver } from "react-hook-form";
 import { z } from "zod";
 import { services } from "@/data/services";
 import { site } from "@/data/site";
@@ -103,7 +103,7 @@ export function BookingForm({ locale, dictionary }: BookingFormProps) {
     register,
     handleSubmit,
     trigger,
-    watch,
+    control,
     setValue,
     clearErrors,
     formState: { errors },
@@ -123,7 +123,7 @@ export function BookingForm({ locale, dictionary }: BookingFormProps) {
     },
   });
 
-  const values = watch();
+  const values = useWatch({ control }) as BookingValues;
   const selectedService = services.find(
     (service) => service.slug === values.service,
   );
@@ -381,7 +381,7 @@ export function BookingForm({ locale, dictionary }: BookingFormProps) {
                             <input
                               type="radio"
                               value={service.slug}
-                              aria-required="true"
+                              required
                               {...register("service")}
                               className="peer sr-only"
                             />
@@ -446,7 +446,7 @@ export function BookingForm({ locale, dictionary }: BookingFormProps) {
                             <input
                               type="radio"
                               value={date.iso}
-                              aria-required="true"
+                              required
                               {...register("date", {
                                 onChange: () => {
                                   setValue("time", "", {
@@ -517,7 +517,7 @@ export function BookingForm({ locale, dictionary }: BookingFormProps) {
                                 <input
                                   type="radio"
                                   value={slot.time}
-                                  aria-required="true"
+                                  required
                                   {...register("time")}
                                   className="peer sr-only"
                                 />
@@ -579,7 +579,7 @@ export function BookingForm({ locale, dictionary }: BookingFormProps) {
                           id="booking-name"
                           type="text"
                           autoComplete="name"
-                          aria-required="true"
+                          required
                           placeholder={booking.placeholders.name}
                           aria-invalid={Boolean(errors.name)}
                           aria-describedby={
@@ -613,7 +613,7 @@ export function BookingForm({ locale, dictionary }: BookingFormProps) {
                           inputMode="tel"
                           autoComplete="tel"
                           dir="ltr"
-                          aria-required="true"
+                          required
                           placeholder={booking.placeholders.phone}
                           aria-invalid={Boolean(errors.phone)}
                           aria-describedby={
@@ -706,7 +706,7 @@ export function BookingForm({ locale, dictionary }: BookingFormProps) {
                       <label className="flex cursor-pointer items-start gap-3 rounded-2xl border border-ink/[0.06] bg-crystal-25/70 p-3.5">
                         <input
                           type="checkbox"
-                          aria-required="true"
+                          required
                           aria-invalid={Boolean(errors.consent)}
                           aria-describedby={
                             errors.consent ? "consent-error" : undefined
@@ -781,7 +781,7 @@ export function BookingForm({ locale, dictionary }: BookingFormProps) {
             </div>
           </form>
 
-          <p className="mt-4 text-center text-[0.58rem] leading-5 text-ink/26">
+          <p className="mt-4 text-center text-[0.6rem] leading-5 text-ink/45">
             {booking.demoNote}
           </p>
         </>
@@ -913,7 +913,7 @@ export function BookingForm({ locale, dictionary }: BookingFormProps) {
           <p className="mt-4 text-center text-[0.62rem] leading-5 text-ink/46">
             {booking.success.note}
           </p>
-          <p className="mt-1 text-center text-[0.58rem] text-ink/24">
+          <p className="mt-1 text-center text-[0.6rem] text-ink/40">
             {booking.demoNote}
           </p>
 
